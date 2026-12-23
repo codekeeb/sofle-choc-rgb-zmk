@@ -19,7 +19,7 @@ manifest:
     # with future upstream additions.
     - name: zmk-studio-messages
       remote: codekeeb
-      revision: sensor-binding-rpc
+      revision: diag-rpc
     # Override the Zephyr that ZMK imports: the v3.5.0+zmk-fixes branch got
     # a Nordic HAL bump on 2025-05-26 that breaks WS2812 output over SPIM on
     # this keyboard (LEDs dark with "correct" SPI data). It is pinned to the
