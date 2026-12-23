@@ -19,7 +19,7 @@ manifest:
     # with future upstream additions.
     - name: zmk-studio-messages
       remote: codekeeb
-      revision: diag-rpc
+      revision: key-colors
     # Override the Zephyr that ZMK imports: the v3.5.0+zmk-fixes branch got
     # a Nordic HAL bump on 2025-05-26 that breaks WS2812 output over SPIM on
     # this keyboard (LEDs dark with "correct" SPI data). It is pinned to the
@@ -52,6 +52,6 @@ manifest:
     # Fork with runtime animation selection (behavior &oledanim)
     - name: zmk-nice-oled
       remote: codekeeb
-      revision: selectable
+      revision: vbus-bolt
   self:
     path: config
