@@ -107,7 +107,7 @@ Every mode is a node in both `sofle_*.overlay` files (edit BOTH!):
 
 ### Architecture and fixes over upstream zmk-rgb-fx
 
-Code lives in `src/` + `dts/` + `include/` (the repo is also a Zephyr
+Code lives in the common module (branch `common` of codekeeb/zmk-nice-oled, a Zephyr
 module). On top of upstream we fixed/added: a typo that voided
 `key-pixels`, the ripple distance table left unfilled, global `locality`
 on the behavior, starting the incoming effect on mode change, sanitizing
@@ -139,7 +139,7 @@ build with Smart Battery), and the logo asset.
 
 ## 🔋 Battery
 
-- **Real percentage**: custom driver (`src/battery_nrf_vddh_curve.c`) with
+- **Real percentage**: custom driver (`battery_nrf_vddh_curve.c` in the common module) with
   an interpolated LiPo discharge curve (21 points) instead of ZMK's
   4.20→3.45 V straight line, which underreports charge for most of the
   battery's life. The % depends ONLY on voltage: the cell's mAh don't

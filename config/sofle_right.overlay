@@ -15,6 +15,15 @@
         zmk,rgb-fx = &fx_group;
     };
 
+    /* LED of each key the built-in layer colours use (chain indices). */
+    layer_pixels {
+        compatible = "codekeeb,layer-pixels";
+        thumb-pixels = <5 6 7 16 17>;
+        arrow-pixels = <13 9 14 19>;
+        bt-clear-pixel = <29>;
+        bt-profile-pixels = <22 21 12 11 0>;
+    };
+
     rgb_fx: rgb_fx {
         compatible = "zmk,rgb-fx";
         drivers = <&led_strip>;
