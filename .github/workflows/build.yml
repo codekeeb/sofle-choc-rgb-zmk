@@ -15,6 +15,10 @@ jobs:
     permissions:
       contents: write
     steps:
+      # First: it empties the workspace.
+      - name: Check out the release notes
+        uses: actions/checkout@v4
+
       - name: Download firmware artifact
         uses: actions/download-artifact@v4
         with:
@@ -43,4 +47,5 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: SofleChoc-${{ github.ref_name }}.zip
+          body_path: .github/release-notes/${{ github.ref_name }}.md
           generate_release_notes: true
