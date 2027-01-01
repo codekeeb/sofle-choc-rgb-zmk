@@ -74,12 +74,12 @@ The maps live in `config/sofle_left.overlay` and
 | 2  | Ripple       | Blue waves from each pressed key (per half)                  |
 | 3  | Sparkle      | Cyan/magenta sparkles                                        |
 | 4  | Solid        | Uniform color cycling amber↔pink                             |
-| 5  | Fire         | Vertical red-orange-yellow gradient, fast                    |
-| 6  | Ocean        | Blue-cyan-green horizontal, very slow                        |
+| 5  | Fire         | Flames rising from the thumbs                                |
+| 6  | Ocean        | Drifting water, from deep blue to foam                       |
 | 7  | Gold sparkle | Fast golden sparkles                                         |
 | 8  | Pink ripple  | Faster, wider pink waves                                     |
 | 9  | Sunset       | **Static**: orange-coral-pink-purple-blue (S100, tight arc)  |
-| 10 | Heatmap      | Each key lights up when pressed and fades out (~1.2 s)       |
+| 10 | Heatmap      | Keys heat up with use, from ember to blue, and spread        |
 
 ### Global controls (affect every mode)
 
@@ -108,7 +108,7 @@ Every mode is a node in both `sofle_*.overlay` files (edit BOTH!):
   (0 red, 60 yellow, 120 green, 180 cyan, 240 blue, 300 magenta);
   S=100 and L=50 is the purest, most vivid color (L>50 washes to white).
 - `duration` — seconds per cycle (gradient/solid/sparkle), ms of wave
-  travel (ripple) or ms of fade-out (heatmap). Lower = faster.
+  travel (ripple). The heatmap uses `cooling`, ms to lose half its heat. Lower = faster.
 - `gradient-width` — with N colors there are N segments (the last wraps
   to the first); to show the full arc without repeating on the keyboard
   (240 units): `width = 240 * N / (N-1)`.
